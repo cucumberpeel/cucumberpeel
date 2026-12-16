@@ -1,11 +1,1 @@
-## 👋
-<p><a href="https://amorygao.myportfolio.com" target="_blank"></a></p>
-<p>projects</p>
-<ul>
-  <li><a href="https://hatch-recipes-609a77c88ef8.herokuapp.com" target="_blank">Hatch - a recipe blog</a></li>
-  <li><a href="https://cucumberpeel.github.io/laluz" target="_blank">Laluz - an e-commerce storefront</a></li>
-</ul>
-<p>in progress</p>
-<ul>
-  <li><a href="https://github.com/cucumberpeel/skatercal">skatercal - Chrome extension for figure skating competitions<a/></li>
-</ul>
+## 哈喽
